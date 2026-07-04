@@ -9,7 +9,6 @@ This repository is my personal space where I document my learning, experiments, 
 * 🐍 Python
 * Git & GitHub
 * Problem Solving
-* Data Structures & Algorithms
 
 ## 🎯 Goal
 
